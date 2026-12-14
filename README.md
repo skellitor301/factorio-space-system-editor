@@ -1,5 +1,7 @@
 # Factorio Space System Editor
 
+[**▶ Launch Factorio Space System Editor**](https://skellitor301.github.io/factorio-space-system-editor/) · [Privacy Policy](https://skellitor301.github.io/factorio-space-system-editor/privacy.html)
+
 **Factorio Space System Editor** is a standalone, browser-based visual editor for planning and documenting Factorio-style space systems.
 
 It is intended for mod authors, modpack maintainers, compatibility-patch authors, and players who want to prototype stellar layouts before translating them into Factorio mod data.
@@ -103,6 +105,8 @@ Browsers without direct folder access can still use ordinary download/upload, co
 The editor contains a much more complete Help section covering snapping, orbital parenting, route guides, model behavior, JSON workflows, and keyboard controls.
 
 ## Data and privacy
+
+Read the [full Privacy Policy](https://skellitor301.github.io/factorio-space-system-editor/privacy.html) for information about browser storage, folder permissions, GitHub hosting, and privacy choices.
 
 The editor is a local HTML application.
 
